@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:58A6FF&height=200&section=header&text=Armin%20Bater&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20WordPress%20%7C%20Automation&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Header" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Armin+%F0%9F%91%8B;Full-Stack+%26+WordPress+Developer;Automation+with+n8n+%26+Telegram+Bots;FiveM+Script+Developer" alt="Typing SVG" />
 
 **Web developer from Mazandaran, Iran — I build fast, secure websites, automate workflows, and write game-server scripts.**
