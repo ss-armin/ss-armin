@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="432" viewBox="0 0 1200 432">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090c10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="15%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity="0.025"/>
+    </pattern>
+    <clipPath id="win"><rect x="1" y="1" width="1198" height="430" rx="14"/></clipPath>
+    <clipPath id="c0"><rect x="36" y="70" height="38" width="0"><animate attributeName="width" values="0;159;159;262;1200" keyTimes="0;0.01;0.25;0.96;1" dur="0.90s" begin="0.60s" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="36" y="146" height="38" width="0"><animate attributeName="width" values="0;159;159;347;1200" keyTimes="0;0.01;0.25;0.96;1" dur="1.31s" begin="2.15s" fill="freeze"/></rect></clipPath><clipPath id="c4"><rect x="36" y="222" height="38" width="0"><animate attributeName="width" values="0;159;159;347;1200" keyTimes="0;0.01;0.25;0.96;1" dur="1.31s" begin="4.11s" fill="freeze"/></rect></clipPath><clipPath id="c6"><rect x="36" y="298" height="38" width="0"><animate attributeName="width" values="0;159;159;408;1200" keyTimes="0;0.01;0.25;0.96;1" dur="1.66s" begin="6.07s" fill="freeze"/></rect></clipPath>
+    <style>
+      text { font: 500 20px 'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace; fill: #c9d1d9; white-space: pre; }
+      .u { fill: #39d353; font-weight: 700; }
+      .h { fill: #58a6ff; font-weight: 700; }
+      .p { fill: #d2a8ff; font-weight: 700; }
+      .w { fill: #e6edf3; }
+      .dim { fill: #6e7681; }
+      .name { fill: #39d353; font-weight: 800; }
+      .y { fill: #e3b341; }
+      .b { fill: #79c0ff; }
+      .g { fill: #39d353; font-weight: 700; }
+      .title { font: 600 15px 'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace; fill: #8b949e; }
+      .cursor { fill: #39d353; animation: blink 1s steps(1) infinite; }
+      .scanbar { animation: sweep 7s linear infinite; }
+      @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes sweep { from { transform: translateY(-80px); } to { transform: translateY(512px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#win)">
+    <rect width="1200" height="432" fill="url(#bg)"/>
+    <rect width="1200" height="432" fill="url(#glow)"/>
+    <rect width="1200" height="44" fill="#161b22"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#30363d"/>
+    <circle cx="28" cy="22" r="7" fill="#ff5f57"/>
+    <circle cx="52" cy="22" r="7" fill="#febc2e"/>
+    <circle cx="76" cy="22" r="7" fill="#28c840"/>
+    <text class="title" x="600" y="27" text-anchor="middle">armin@dev: ~ — zsh</text>
+    <text x="40" y="96" clip-path="url(#c0)"><tspan class="u">armin</tspan><tspan class="w">@</tspan><tspan class="h">dev</tspan><tspan class="w">:</tspan><tspan class="p">~</tspan><tspan class="w">$ </tspan><tspan class="w">whoami</tspan></text><text x="40" y="134" opacity="0"><tspan class="name">Armin Bater</tspan><tspan class="dim">  //  </tspan><tspan class="w">Full-Stack Developer · Mazandaran, Iran</tspan><set attributeName="opacity" to="1" begin="1.70s" fill="freeze"/></text><text x="40" y="172" clip-path="url(#c2)"><tspan class="u">armin</tspan><tspan class="w">@</tspan><tspan class="h">dev</tspan><tspan class="w">:</tspan><tspan class="p">~</tspan><tspan class="w">$ </tspan><tspan class="w">cat stack.txt</tspan></text><text x="40" y="210" opacity="0"><tspan class="y">WordPress</tspan><tspan class="dim"> · </tspan><tspan class="y">WooCommerce</tspan><tspan class="dim"> · </tspan><tspan class="y">PHP</tspan><tspan class="dim"> · </tspan><tspan class="y">JavaScript</tspan><tspan class="dim"> · </tspan><tspan class="y">n8n</tspan><tspan class="dim"> · </tspan><tspan class="y">Lua</tspan><tspan class="dim"> · </tspan><tspan class="y">Figma</tspan><set attributeName="opacity" to="1" begin="3.66s" fill="freeze"/></text><text x="40" y="248" clip-path="url(#c4)"><tspan class="u">armin</tspan><tspan class="w">@</tspan><tspan class="h">dev</tspan><tspan class="w">:</tspan><tspan class="p">~</tspan><tspan class="w">$ </tspan><tspan class="w">ls ~/services</tspan></text><text x="40" y="286" opacity="0"><tspan class="b">ui-ux/  frontend/  backend/  wordpress/  seo/  security/  automation/  fivem/</tspan><set attributeName="opacity" to="1" begin="5.62s" fill="freeze"/></text><text x="40" y="324" clip-path="url(#c6)"><tspan class="u">armin</tspan><tspan class="w">@</tspan><tspan class="h">dev</tspan><tspan class="w">:</tspan><tspan class="p">~</tspan><tspan class="w">$ </tspan><tspan class="w">./hire-me --status</tspan></text><text x="40" y="362" opacity="0"><tspan class="g">● available</tspan><tspan class="w"> for freelance projects  </tspan><tspan class="dim">→ t.me/imarminbtr</tspan><set attributeName="opacity" to="1" begin="7.93s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="8.38s" fill="freeze"/><text x="40" y="400"><tspan class="u">armin</tspan><tspan class="w">@</tspan><tspan class="h">dev</tspan><tspan class="w">:</tspan><tspan class="p">~</tspan><tspan class="w">$ </tspan></text><rect class="cursor" x="199" y="381" width="12" height="24"/></g>
+    <rect width="1200" height="432" fill="url(#scan)"/>
+    <g class="scanbar"><rect width="1200" height="60" fill="#39d353" opacity="0.025"/></g>
+  </g>
+  <rect x="1" y="1" width="1198" height="430" rx="14" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
