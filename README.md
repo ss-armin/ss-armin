@@ -1,250 +1,193 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Armin Bater — Full-Stack Developer, WordPress, Automation" />
+<img src="./terminal.svg" width="100%" alt="armin@dev:~$ whoami — Armin Bater, Full-Stack Developer" />
 
-[![Website](https://img.shields.io/badge/Website-arminbtr.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arminbtr.ir)
-[![Telegram](https://img.shields.io/badge/Telegram-@imarminbtr-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/imarminbtr)
-[![Email](https://img.shields.io/badge/Email-imarminbtr@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imarminbtr@gmail.com)
+<br>
+
+[![Website](https://img.shields.io/badge/arminbtr.ir-0d1117?style=for-the-badge&logo=googlechrome&logoColor=39d353)](https://arminbtr.ir)
+[![Telegram](https://img.shields.io/badge/@imarminbtr-0d1117?style=for-the-badge&logo=telegram&logoColor=39d353)](https://t.me/imarminbtr)
+[![Email](https://img.shields.io/badge/imarminbtr@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353)](mailto:imarminbtr@gmail.com)
+[![Status](https://img.shields.io/badge/●_open_to_work-0d1117?style=for-the-badge&logoColor=39d353&labelColor=0d1117&color=0d1117)](https://t.me/imarminbtr)
 
 </div>
 
----
+<br>
 
-## 👋 About Me
+### `~$ cat about.js`
 
-I'm **Armin Bater**, a full-stack web developer based in **Mazandaran, Iran**. I design and build complete digital products — from the first wireframe to a fast, secure, live website — and I keep them running after launch.
+```js
+const armin = {
+  role:      "Full-Stack Developer",
+  location:  "Mazandaran, Iran",
+  core:      ["WordPress", "WooCommerce", "Front-End"],
+  extras:    ["n8n Automation", "Telegram Bots", "FiveM Scripts"],
+  approach:  "fast · secure · easy to maintain",
+  background:"IT department of a 5-star hotel — reliability first",
+  openTo:    "freelance projects 🚀",
+};
+```
 
-My core is **WordPress and modern front-end development**: custom themes and plugins written from scratch, WooCommerce stores, and interfaces that are both good-looking and easy to use. Around that core I build **automation** (n8n workflows and Telegram bots) that removes repetitive work from a business, and I develop **game-server scripts** for FiveM and Minecraft communities.
-
-I've also worked in the **IT department of a 5-star hotel**, where I learned what it means to keep real systems available for real users every day. That mindset — reliability, security and clean handover — is part of everything I ship.
-
-> 🎯 **What clients get:** one developer who understands design, code, servers and automation — so nothing gets lost between "the designer", "the programmer" and "the server guy".
-
----
-
-## 🚀 Services — In Depth
-
-<details open>
-<summary><b>🎨 UI/UX Design</b> — interfaces people understand in seconds</summary>
+> One person who speaks **design, code, servers and automation** — so nothing gets lost between "the designer", "the developer" and "the server guy".
 
 <br>
 
-- **Research first:** who the users are, what they need to do, and what's stopping them today.
-- **Information architecture & wireframes:** page structure and user flows before any visual polish.
-- **High-fidelity design in Figma:** design systems with consistent colors, typography, spacing and reusable components.
-- **Responsive by default:** every screen is designed for mobile, tablet and desktop — not "shrunk" later.
-- **RTL & Persian typography:** proper right-to-left layouts and Persian fonts, a detail most templates get wrong.
-- **Deliverables:** Figma files, clickable prototypes, and a component library ready for development.
+### `~$ ls -la ~/services`
 
-</details>
+```diff
+@@ 8 services · all from one developer @@
++ ui-ux/          Figma designs, design systems, RTL & Persian typography
++ frontend/       semantic HTML, modern CSS, JavaScript — fast & accessible
++ backend/        PHP, MySQL, Python, REST APIs and integrations
++ wordpress/      custom themes & plugins, WooCommerce, speed tuning
++ seo/            technical & on-page SEO, Core Web Vitals
++ security/       hardening, monitoring, backups, malware cleanup
++ automation/     n8n workflows and Telegram bots
++ gameservers/    FiveM (QBCore · ESX · standalone) and Minecraft
+```
 
 <details>
-<summary><b>🌐 Front-End Development</b> — fast, accessible, pixel-accurate</summary>
+<summary><code>~$ cat ~/services/* --verbose</code> &nbsp;👈 click for the full breakdown</summary>
 
 <br>
 
-- **Semantic HTML5, modern CSS (Flexbox, Grid, custom properties) and JavaScript (ES6+).**
-- **Performance:** optimized images, lazy loading, minimal render-blocking resources and good Core Web Vitals scores.
-- **Accessibility:** keyboard navigation, readable contrast and proper labels.
-- **Animations that serve the user:** subtle motion for feedback and hierarchy, never just decoration.
-- **Cross-browser testing** on Chrome, Firefox, Safari and mobile browsers.
+```yaml
+ui-ux:
+  research:     who the users are and what blocks them today
+  structure:    information architecture, user flows, wireframes
+  design:       high-fidelity Figma, design systems, reusable components
+  responsive:   mobile, tablet and desktop designed — not "shrunk"
+  rtl:          proper right-to-left layouts and Persian fonts
+  deliver:      Figma files, clickable prototypes, component library
+
+frontend:
+  stack:        semantic HTML5, CSS (Flexbox, Grid, variables), JS ES6+
+  performance:  optimized images, lazy loading, good Core Web Vitals
+  a11y:         keyboard navigation, contrast, proper labels
+  motion:       subtle animations that guide — never just decoration
+  tested_on:    Chrome, Firefox, Safari, mobile browsers
+
+backend:
+  languages:    PHP, Python
+  database:     MySQL
+  apis:         REST endpoints, payment gateways, SMS, third-party services
+  code:         clean and documented — easy for the next developer
+
+wordpress:
+  themes:       custom from scratch, or ready themes via child themes
+  plugins:      features that don't exist off the shelf (e.g. Moadian Yar)
+  woocommerce:  products, variations, checkout, Iranian gateways, shipping
+  editing:      Gutenberg blocks or Elementor — clients edit without code
+  speed:        caching, database cleanup, asset optimization
+  stealth:      sites that don't advertise "WordPress" to scanners
+
+seo:
+  technical:    URLs, sitemaps, robots, canonicals, schema markup
+  on_page:      headings, meta tags, internal links, alt texts
+  speed:        Core Web Vitals — performance is a ranking factor
+  monitoring:   Google Search Console setup and indexing checks
+
+security:
+  hardening:    firewall, login protection, file permissions
+  monitoring:   uptime, malware scans, suspicious activity alerts
+  updates:      core, themes, plugins — always with a backup first
+  backups:      scheduled off-site backups + tested restore
+  recovery:     malware cleanup and post-hack repair
+
+automation:
+  n8n:          connects website, forms, sheets, email, CRM, messengers
+  examples:
+    - new order        → instant Telegram message to the team
+    - form submission  → Google Sheet + follow-up email
+    - bank SMS         → automatic expense log
+  telegram_bots: support, order tracking, notifications, team tools
+  hosting:      self-hosted options — your data stays yours
+
+gameservers:
+  fivem:        custom Lua scripts + server setup (QBCore, ESX, standalone, VMP)
+  quality:      optimized loops, config files, docs, framework-independent
+  minecraft:    server install, plugins and configuration
+```
 
 </details>
-
-<details>
-<summary><b>⚙️ Back-End Development</b> — logic, data and integrations</summary>
 
 <br>
 
-- **PHP & MySQL** for custom features, dashboards and business logic.
-- **Python** for scripts, data processing and tools.
-- **REST APIs:** building endpoints and connecting websites to payment gateways, SMS services and third-party platforms.
-- **Clean, documented code** that another developer can take over without guessing.
+### `~$ tech --stack`
 
-</details>
-
-<details>
-<summary><b>🧩 WordPress & WooCommerce</b> — my main specialty</summary>
-
-<br>
-
-- **Custom themes from scratch** — no bloated page builders unless the client needs to edit visually (then Gutenberg blocks or Elementor, set up properly).
-- **Custom plugins** for features that don't exist off the shelf (see *Moadian Yar* below).
-- **WooCommerce stores:** product structure, variations, checkout flow, Iranian payment gateways, shipping rules and order automation.
-- **Ready-theme customization** when budget or timeline calls for it — done without breaking future updates (child themes, hooks).
-- **Speed optimization:** caching, database cleanup, asset optimization and image compression.
-- **Hiding the stack:** sites that don't advertise themselves as WordPress to scanners and bots.
-- **Easy to manage:** clients and their teams can update content themselves without touching code.
-
-</details>
-
-<details>
-<summary><b>📈 SEO</b> — technical foundations that rank</summary>
-
-<br>
-
-- **Technical SEO:** clean URL structure, sitemaps, robots rules, canonical tags and structured data (schema).
-- **On-page SEO:** headings, meta titles/descriptions, internal linking and image alt texts.
-- **Speed & Core Web Vitals** — because performance is a ranking factor.
-- **Search Console setup and monitoring** to catch indexing problems early.
-
-</details>
-
-<details>
-<summary><b>🔒 Maintenance & Security</b> — your site stays up and safe</summary>
-
-<br>
-
-- **Hardening:** firewall and security plugins configured correctly, login protection, file permissions and disabled attack surfaces.
-- **Monitoring:** uptime, malware scans and suspicious activity alerts.
-- **Updates done safely:** core, themes and plugins updated with backups first.
-- **Backups & recovery:** scheduled off-site backups and a tested restore process.
-- **Malware cleanup** and post-hack recovery when something has already gone wrong.
-
-</details>
-
-<details>
-<summary><b>🤖 Automation — n8n & Telegram Bots</b> — let machines do the boring work</summary>
-
-<br>
-
-- **n8n workflows** that connect the tools a business already uses: website, forms, spreadsheets, email, CRM and messaging.
-- **Examples:** new order → instant Telegram message to the team; form submission → Google Sheet + email follow-up; bank SMS → automatic expense log.
-- **Telegram bots** for customer support, order tracking, notifications, content delivery and internal team tools.
-- **Self-hosted options** so business data stays under the client's control.
-
-</details>
-
-<details>
-<summary><b>🎮 Game Servers — FiveM & Minecraft</b> — scripts and full server setup</summary>
-
-<br>
-
-- **FiveM (GTA V RP):** custom Lua scripts, server setup and configuration for QBCore, ESX and standalone servers — plus VMP.
-- **Script quality matters:** optimized loops, configurable options, clean `fxmanifest`, documentation and framework-independent design where possible.
-- **Minecraft:** server installation, plugins and configuration.
-- **Open-source scripts** on this profile — like [ss-AntiVDM](https://github.com/ss-armin/ss-AntiVDM), a complete anti vehicle-deathmatch system.
-
-</details>
-
----
-
-## 🛠️ Tech Stack
-
-<table>
-<tr>
-<td align="center" width="150"><b>Front-End</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,js&perline=8" /></td>
-</tr>
-<tr>
-<td align="center"><b>Back-End</b></td>
-<td><img src="https://skillicons.dev/icons?i=php,python,mysql&perline=8" /></td>
-</tr>
-<tr>
-<td align="center"><b>CMS & E-commerce</b></td>
-<td><img src="https://skillicons.dev/icons?i=wordpress&perline=8" /> &nbsp; <b>WooCommerce · Elementor · Gutenberg</b></td>
-</tr>
-<tr>
-<td align="center"><b>Mobile</b></td>
-<td><img src="https://skillicons.dev/icons?i=flutter,dart&perline=8" /></td>
-</tr>
-<tr>
-<td align="center"><b>Game Dev</b></td>
-<td><img src="https://skillicons.dev/icons?i=lua&perline=8" /> &nbsp; <b>FiveM · QBCore · ESX · Minecraft</b></td>
-</tr>
-<tr>
-<td align="center"><b>Automation</b></td>
-<td><b>n8n · Telegram Bot API · Webhooks · REST APIs</b></td>
-</tr>
-<tr>
-<td align="center"><b>Design</b></td>
-<td><img src="https://skillicons.dev/icons?i=figma&perline=8" /></td>
-</tr>
-<tr>
-<td align="center"><b>Tools & Servers</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,linux,vscode&perline=8" /> &nbsp; <b>cPanel · DNS · SSL</b></td>
-</tr>
-</table>
-
----
-
-## ⭐ Featured Projects
-
-### 🧾 Moadian Yar (مؤدیان یار)
-A **WordPress plugin** built for Iranian businesses, focused on Iran's *Moadian* (taxpayer) system. It brings a government-related workflow into the WordPress dashboard so store owners don't have to handle it manually.
-`WordPress` `PHP` `Plugin Development`
-
-### 🧩 CleanScripts — [cleanscripts.ir](https://cleanscripts.ir)
-A **team brand** (4 developers) selling ready-made software, web applications and **custom GTA V roleplay scripts**. I worked on the redesign of the website: a professional storefront with a gaming-styled GTA section, team profiles, and a block-editor setup so the whole team can edit content without code.
-`WordPress` `UI/UX` `FiveM`
-
-### 🚗 [ss-AntiVDM](https://github.com/ss-armin/ss-AntiVDM)
-A complete **anti vehicle-deathmatch system for FiveM**, working on every framework (QBCore, Qbox, ESX, ox_core, vRP, standalone):
-- Run-over and ramming damage protection
-- Driver detection with speed, vehicle and plate
-- Discord webhook logs and a strike system (warn → alert admins → kick)
-- Zones, admin commands, exports, English & Persian locales and an update checker
-
-`Lua` `FiveM` `Discord Webhooks`
-
-### 🎮 FiveM Script Collection
-Lightweight, focused scripts for RP servers: [ss-DriverCantShoot](https://github.com/ss-armin/ss-DriverCantShoot), [ss-takehostage](https://github.com/ss-armin/ss-takehostage), [ss-cruise-control](https://github.com/ss-armin/ss-cruise-control), [ss-car-maxspeed](https://github.com/ss-armin/ss-car-maxspeed), [ss-realvehicledamage](https://github.com/ss-armin/ss-realvehicledamage) and more.
-`Lua` `FiveM`
-
-### 📱 [Animated Splash Screen](https://github.com/ss-armin/Animated-Splash-Screen)
-A smooth animated splash screen for **Flutter** apps.
-`Flutter` `Dart`
-
-### 🌐 Website Templates
-Responsive HTML/CSS templates for different businesses: [cafe & restaurant](https://github.com/ss-armin/cafe-restaurant-01), [coffee shop](https://github.com/ss-armin/Coffee-shop-04), [game server](https://github.com/ss-armin/game-server-03), [personal portfolio](https://github.com/ss-armin/personal-05) and a [coming-soon page](https://github.com/ss-armin/web-comingsoon).
-`HTML` `CSS` `Responsive`
-
----
-
-## 🔄 How I Work
-
-| Step | What happens | You get |
-|:---:|---|---|
-| **1. Discovery** | We talk about your business, users, goals and budget | A clear scope — no surprises later |
-| **2. Plan & Design** | Structure, wireframes, then the visual design | Designs you approve before any code |
-| **3. Development** | Clean, documented code with regular progress updates | A staging link to watch it grow |
-| **4. Testing** | Speed, security, mobile and browser checks | A site that works everywhere |
-| **5. Launch** | Deployment, SSL, SEO basics and analytics | Your project live, done right |
-| **6. Support** | Maintenance, monitoring and improvements | Peace of mind after launch |
-
----
-
-## 💼 Experience
-
-- **Freelance Full-Stack Developer** — WordPress sites, custom plugins, online stores, automation and game-server development for clients and my own projects.
-- **IT Department — 5-star Araz Hotel, Nowshahr** — day-to-day IT support and keeping hotel systems running reliably.
-- **Live Production** — operating a video switcher and PTZ cameras for an amphitheater, which shaped my eye for visuals and real-time reliability.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ss-armin&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ss-armin&layout=compact&theme=github_dark&hide_border=true" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql,wordpress,lua,flutter,dart,figma,git,github,linux&theme=dark&perline=14" />
 </p>
 
----
+```diff
++ also: WooCommerce · Elementor · Gutenberg · n8n · Telegram Bot API · Webhooks · FiveM · QBCore · ESX · cPanel
+```
 
-## 📬 Let's Work Together
+<br>
 
-I'm **open to freelance projects** — websites, online stores, custom plugins, automation and FiveM development.
+### `~$ git log --featured --oneline`
 
-- 🌐 Portfolio & services: **[arminbtr.ir](https://arminbtr.ir)**
-- 💬 Telegram (fastest): **[@imarminbtr](https://t.me/imarminbtr)**
-- 📧 Email: **[imarminbtr@gmail.com](mailto:imarminbtr@gmail.com)**
+<p align="left">
+  <a href="https://github.com/ss-armin/ss-AntiVDM"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=ss-armin&repo=ss-AntiVDM&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d" /></a>
+  <a href="https://github.com/ss-armin/ss-DriverCantShoot"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=ss-armin&repo=ss-DriverCantShoot&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d" /></a>
+</p>
 
-When you message me, include **what you need, your deadline and your budget range** — I'll reply with a clear plan.
+```diff
++ ss-AntiVDM        v2.0 — complete anti-VDM system for every FiveM framework
+                    protection · driver detection · Discord logs · strikes · zones
++ moadian-yar       WordPress plugin for Iranian businesses (Moadian taxpayer system)
++ cleanscripts.ir   team brand — software, web apps & custom GTA V RP scripts (site redesign)
++ fivem-scripts     DriverCantShoot · takehostage · cruise-control · car-maxspeed · more
++ flutter           animated splash screen for Flutter apps
++ web-templates     responsive sites: cafe · coffee shop · game server · portfolio
+```
+
+<br>
+
+### `~$ ./workflow.sh`
+
+```bash
+[1/6] discovery   →  your goals, users and budget      ✔ clear scope, no surprises
+[2/6] design      →  wireframes, then visual design    ✔ approved before any code
+[3/6] develop     →  clean, documented code            ✔ staging link to follow along
+[4/6] test        →  speed · security · mobile         ✔ works everywhere
+[5/6] launch      →  deploy · SSL · SEO · analytics    ✔ live, done right
+[6/6] support     →  monitoring & maintenance          ✔ peace of mind
+```
+
+<br>
+
+### `~$ history | grep experience`
+
+```diff
++ freelance        Full-Stack Developer — websites, plugins, stores, automation, FiveM
++ araz-hotel       IT Department · 5-star Araz Hotel, Nowshahr
++ live-production  video switcher & PTZ camera operator · amphitheater
+```
+
+<br>
+
+### `~$ github --stats`
+
+<p align="left">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ss-armin&show_icons=true&count_private=true&hide_border=false&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d&ring_color=39d353" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ss-armin&layout=compact&hide_border=false&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=30363d" />
+</p>
+
+<br>
+
+### `~$ ./contact.sh`
+
+```bash
+telegram  →  @imarminbtr            # fastest reply
+email     →  imarminbtr@gmail.com
+website   →  arminbtr.ir
+# tip: send what you need + deadline + budget range → you get a clear plan back
+```
 
 <div align="center">
 
 <br>
 
-⭐ *If you find my open-source work useful, a star means a lot.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=39D353&center=true&vCenter=true&width=520&lines=%3E+thanks+for+visiting_;%3E+let's+build+something+great_" alt="thanks for visiting" />
 
 </div>
