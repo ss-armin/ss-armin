@@ -127,16 +127,13 @@ gameservers:
 ### `~$ git log --featured --oneline`
 
 <p align="left">
-  <a href="https://github.com/ss-armin/ss-AntiVDM"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=ss-armin&repo=ss-AntiVDM&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d" /></a>
-  <a href="https://github.com/ss-armin/ss-DriverCantShoot"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=ss-armin&repo=ss-DriverCantShoot&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d" /></a>
+  <a href="https://github.com/ss-armin/ss-AntiVDM"><img width="49%" src="./cards/antivdm.svg" alt="ss-AntiVDM" /></a>
+  <a href="https://arminbtr.ir"><img width="49%" src="./cards/moadian.svg" alt="Moadian Yar" /></a>
+  <a href="https://cleanscripts.ir"><img width="49%" src="./cards/cleanscripts.svg" alt="CleanScripts" /></a>
+  <a href="https://github.com/ss-armin?tab=repositories&q=ss-&language=lua"><img width="49%" src="./cards/fivem.svg" alt="FiveM Script Pack" /></a>
 </p>
 
 ```diff
-+ ss-AntiVDM        v2.0 — complete anti-VDM system for every FiveM framework
-                    protection · driver detection · Discord logs · strikes · zones
-+ moadian-yar       WordPress plugin for Iranian businesses (Moadian taxpayer system)
-+ cleanscripts.ir   team brand — software, web apps & custom GTA V RP scripts (site redesign)
-+ fivem-scripts     DriverCantShoot · takehostage · cruise-control · car-maxspeed · more
 + flutter           animated splash screen for Flutter apps
 + web-templates     responsive sites: cafe · coffee shop · game server · portfolio
 ```
@@ -166,12 +163,9 @@ gameservers:
 
 <br>
 
-### `~$ github --stats`
+### `~$ neofetch`
 
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ss-armin&show_icons=true&count_private=true&hide_border=false&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d&ring_color=39d353" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ss-armin&layout=compact&hide_border=false&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=30363d" />
-</p>
+<img src="./neofetch.svg" width="100%" alt="neofetch — Armin Bater system info" />
 
 <br>
 
