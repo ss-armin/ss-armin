@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410">
+  <defs>
+    <style>
+      text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace; font-size: 18px; white-space: pre; }
+      .file { font-size: 14px; fill: #8b949e; }
+      .user { fill: #39d353; font-weight: 800; font-size: 20px; }
+      .at { fill: #e6edf3; font-size: 20px; }
+      .host { fill: #58a6ff; font-weight: 800; font-size: 20px; }
+      .k { fill: #39d353; font-weight: 700; }
+      .sep { fill: #6e7681; }
+      .v { fill: #c9d1d9; }
+      .ok { fill: #39d353; font-weight: 700; }
+      .logo { font-size: 92px; font-weight: 800; fill: #39d353; }
+      .ring { animation: spin 18s linear infinite; transform-origin: 210px 220px; }
+      .pulse { animation: p 2.4s ease-in-out infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes p { 0%,100% { opacity: .35; } 50% { opacity: .9; } }
+    </style>
+    <radialGradient id="lg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#39d353" stop-opacity=".25"/><stop offset="100%" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="1198" height="408" rx="14" fill="#0d1117"/>
+  <path d="M1 15 a14 14 0 0 1 14 -14 H1185 a14 14 0 0 1 14 14 V44 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="44" x2="1199" y2="44" stroke="#30363d"/>
+  <circle cx="28" cy="22" r="7" fill="#ff5f57"/><circle cx="52" cy="22" r="7" fill="#febc2e"/><circle cx="76" cy="22" r="7" fill="#28c840"/>
+  <text class="file" x="600" y="27" text-anchor="middle">armin@dev: ~ — neofetch</text>
+  <circle cx="210" cy="220" r="120" fill="url(#lg)" class="pulse"/>
+  <polygon points="210,110 305,165 305,275 210,330 115,275 115,165" fill="none" stroke="#39d353" stroke-width="3" filter="url(#glow)"/>
+  <g class="ring"><circle cx="210" cy="220" r="140" fill="none" stroke="#39d353" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 14"/></g>
+  <text class="logo" x="210" y="253" text-anchor="middle" filter="url(#glow)">A</text>
+  <text x="430" y="84"><tspan class="user">armin</tspan><tspan class="at">@</tspan><tspan class="host">dev</tspan></text>
+  <line x1="430" y1="98" x2="580" y2="98" stroke="#30363d" stroke-width="2"/>
+  <text x="430" y="128" opacity="0"><tspan class="k">OS</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">Full-Stack Developer</tspan><set attributeName="opacity" to="1" begin="0.80s" fill="freeze"/></text><text x="430" y="154" opacity="0"><tspan class="k">Host</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">Mazandaran, Iran</tspan><set attributeName="opacity" to="1" begin="1.05s" fill="freeze"/></text><text x="430" y="180" opacity="0"><tspan class="k">Kernel</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">WordPress · WooCommerce</tspan><set attributeName="opacity" to="1" begin="1.30s" fill="freeze"/></text><text x="430" y="206" opacity="0"><tspan class="k">Shell</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">PHP · JavaScript · Python · Lua</tspan><set attributeName="opacity" to="1" begin="1.55s" fill="freeze"/></text><text x="430" y="232" opacity="0"><tspan class="k">DE</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">Figma · UI/UX · RTL design</tspan><set attributeName="opacity" to="1" begin="1.80s" fill="freeze"/></text><text x="430" y="258" opacity="0"><tspan class="k">WM</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">n8n · Telegram Bots · Webhooks</tspan><set attributeName="opacity" to="1" begin="2.05s" fill="freeze"/></text><text x="430" y="284" opacity="0"><tspan class="k">Packages</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">30+ repos · FiveM scripts · templates</tspan><set attributeName="opacity" to="1" begin="2.30s" fill="freeze"/></text><text x="430" y="310" opacity="0"><tspan class="k">Uptime</tspan><tspan class="sep">: </tspan><tspan class="v" x="560">maintenance &amp; security for live sites</tspan><set attributeName="opacity" to="1" begin="2.55s" fill="freeze"/></text><text x="430" y="336" opacity="0"><tspan class="k">Status</tspan><tspan class="sep">: </tspan><tspan class="ok" x="560">● open to freelance projects</tspan><set attributeName="opacity" to="1" begin="2.80s" fill="freeze"/></text>
+  <g opacity="0"><rect x="430" y="366" width="30" height="16" fill="#484f58"/><rect x="464" y="366" width="30" height="16" fill="#ff7b72"/><rect x="498" y="366" width="30" height="16" fill="#3fb950"/><rect x="532" y="366" width="30" height="16" fill="#d29922"/><rect x="566" y="366" width="30" height="16" fill="#58a6ff"/><rect x="600" y="366" width="30" height="16" fill="#bc8cff"/><rect x="634" y="366" width="30" height="16" fill="#39c5cf"/><rect x="668" y="366" width="30" height="16" fill="#f0f6fc"/><set attributeName="opacity" to="1" begin="3.05s" fill="freeze"/></g>
+  <rect x="1" y="1" width="1198" height="408" rx="14" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
