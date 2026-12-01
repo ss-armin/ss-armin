@@ -21,14 +21,14 @@
       <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
 
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="shine" x1="300" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.55"/>
       <stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
       <animateTransform attributeName="gradientTransform" type="translate"
-        values="-1200 0; 1200 0" dur="4.5s" begin="3s" repeatCount="indefinite"/>
+        values="-700 0; 700 0" dur="4.5s" begin="3s" repeatCount="indefinite"/>
     </linearGradient>
 
     <linearGradient id="accent" x1="420" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
@@ -58,7 +58,7 @@
     </filter>
 
     <clipPath id="typeClip">
-      <rect x="0" y="185" width="0" height="50">
+      <rect x="0" y="168" width="0" height="48">
         <animate attributeName="width" from="0" to="1200" dur="2.2s" begin="2.4s" fill="freeze"
           calcMode="spline" keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
       </rect>
@@ -68,7 +68,7 @@
 
     <style>
       .name {
-        font: 800 76px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        font: 800 76px 'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Roboto, Arial, sans-serif;
         letter-spacing: 2px;
         fill: url(#nameFill);
         fill-opacity: 0;
@@ -80,20 +80,20 @@
                    fillIn 1s ease 2s forwards;
       }
       .nameShine {
-        font: 800 76px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        font: 800 76px 'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Roboto, Arial, sans-serif;
         letter-spacing: 2px;
         fill: url(#shine);
       }
       .sub {
-        font: 500 24px 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace;
+        font: 600 22px 'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Roboto, Arial, sans-serif;
         fill: #9ecbff;
-        letter-spacing: 1px;
+        letter-spacing: 2.5px;
       }
       .cur { fill: #58a6ff; animation: blink 1s steps(1) infinite; }
       .line { stroke: url(#accent); stroke-width: 3; stroke-linecap: round;
               stroke-dasharray: 360; stroke-dashoffset: 360;
               animation: drawLine 1.4s ease 1.6s forwards; }
-      .tag { font: 600 15px 'Fira Code', Consolas, monospace; fill: #58a6ff; opacity: 0; }
+      .tag { font: 600 15px Consolas, Menlo, 'DejaVu Sans Mono', monospace; fill: #58a6ff; opacity: 0; }
       .t1 { animation: floatUp 9s linear 0s infinite; }
       .t2 { animation: floatUp 11s linear 2s infinite; }
       .t3 { animation: floatUp 10s linear 4s infinite; }
@@ -182,7 +182,7 @@
 
     <!-- typed subtitle -->
     <g clip-path="url(#typeClip)">
-      <text class="sub" x="600" y="200" text-anchor="middle">Full-Stack Developer · WordPress · Automation<tspan class="cur"> ▍</tspan></text>
+      <text class="sub" x="600" y="200" text-anchor="middle">FULL-STACK DEVELOPER  ·  WORDPRESS  ·  AUTOMATION<tspan class="cur"> |</tspan></text>
     </g>
 
     <!-- badges -->
